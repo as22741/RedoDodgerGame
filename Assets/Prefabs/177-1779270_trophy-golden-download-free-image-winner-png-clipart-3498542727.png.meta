@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: dbacc78dc7ceb8e41851ec9967fec1de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3547730236727519907
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_0
+  - first:
+      213: 7716554360158695257
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_1
+  - first:
+      213: -6923999477338703009
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_2
+  - first:
+      213: -4119582277729753411
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_3
+  - first:
+      213: 4186831280214273283
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_4
+  - first:
+      213: -142773431557000619
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_5
+  - first:
+      213: -5813069507306257708
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_6
+  - first:
+      213: -5429016361861003887
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_7
+  - first:
+      213: 4567836061678280452
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_8
+  - first:
+      213: 6378656837400219420
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_9
+  - first:
+      213: 8927635217466187576
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_10
+  - first:
+      213: -8719336539776644465
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_11
+  - first:
+      213: -5291938723980044634
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_12
+  - first:
+      213: -5383279650020446121
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_13
+  - first:
+      213: -7740333951454614443
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_14
+  - first:
+      213: -4706778953990242399
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_15
+  - first:
+      213: 1638888746805030728
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_16
+  - first:
+      213: -7163142153097384463
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_17
+  - first:
+      213: -4188411410862497782
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_18
+  - first:
+      213: -8817594849245292295
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_19
+  - first:
+      213: -1321086153734944777
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_20
+  - first:
+      213: 223398611058456745
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_21
+  - first:
+      213: 3603753075586525604
+    second: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_0
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2420
+        width: 75
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa6e078ad11c3130800000000000000
+      internalID: 3547730236727519907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 2528
+        width: 53
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f20477e45b61b60800000000000000
+      internalID: 7716554360158695257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_2
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 2521
+        width: 138
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b7c38092309ef90800000000000000
+      internalID: -6923999477338703009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 2580
+        width: 85
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db66ce0bebd44d6c0800000000000000
+      internalID: -4119582277729753411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_4
+      rect:
+        serializedVersion: 2
+        x: 2431
+        y: 2523
+        width: 138
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d6aa7dddc9a1a30800000000000000
+      internalID: 4186831280214273283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_5
+      rect:
+        serializedVersion: 2
+        x: 2462
+        y: 2583
+        width: 85
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5527ea80254c40ef0800000000000000
+      internalID: -142773431557000619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_6
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 2530
+        width: 53
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d20b520514d35fa0800000000000000
+      internalID: -5813069507306257708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_7
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 2422
+        width: 75
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195cd7f026248a4b0800000000000000
+      internalID: -5429016361861003887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_8
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1984
+        width: 113
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f9d8852b6346f30800000000000000
+      internalID: 4567836061678280452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_9
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2147
+        width: 101
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f4b59199a858850800000000000000
+      internalID: 6378656837400219420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 2557
+        height: 2550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fd65dfde455eb70800000000000000
+      internalID: 8927635217466187576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_11
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 2149
+        width: 101
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a87853d91bef680800000000000000
+      internalID: -8719336539776644465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_12
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 1986
+        width: 113
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a61908b4c14f86b0800000000000000
+      internalID: -5291938723980044634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1786
+        width: 187
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75031fd1eafba45b0800000000000000
+      internalID: -5383279650020446121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1584
+        width: 223
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ce6acf74fc49490800000000000000
+      internalID: -7740333951454614443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_15
+      rect:
+        serializedVersion: 2
+        x: 2717
+        y: 1586
+        width: 223
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af702b9a792eaeb0800000000000000
+      internalID: -4706778953990242399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_16
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 1788
+        width: 187
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fe2bbc1a08eb610800000000000000
+      internalID: 1638888746805030728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_17
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1383
+        width: 268
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fde009e928679c90800000000000000
+      internalID: -7163142153097384463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_18
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1217
+        width: 269
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0029525306cfd5c0800000000000000
+      internalID: -4188411410862497782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_19
+      rect:
+        serializedVersion: 2
+        x: 2572
+        y: 1219
+        width: 269
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f89b65c33c91a580800000000000000
+      internalID: -8817594849245292295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_20
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 1385
+        width: 268
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f701f0842f8aade0800000000000000
+      internalID: -1321086153734944777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_21
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1079
+        width: 307
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a874776adba91300800000000000000
+      internalID: 223398611058456745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_22
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 1081
+        width: 307
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a96e88245a130230800000000000000
+      internalID: 3603753075586525604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_0: 3547730236727519907
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_1: 7716554360158695257
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_10: 8927635217466187576
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_11: -8719336539776644465
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_12: -5291938723980044634
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_13: -5383279650020446121
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_14: -7740333951454614443
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_15: -4706778953990242399
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_16: 1638888746805030728
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_17: -7163142153097384463
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_18: -4188411410862497782
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_19: -8817594849245292295
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_2: -6923999477338703009
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_20: -1321086153734944777
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_21: 223398611058456745
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_22: 3603753075586525604
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_3: -4119582277729753411
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_4: 4186831280214273283
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_5: -142773431557000619
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_6: -5813069507306257708
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_7: -5429016361861003887
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_8: 4567836061678280452
+      177-1779270_trophy-golden-download-free-image-winner-png-clipart-3498542727_9: 6378656837400219420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
